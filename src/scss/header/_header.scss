@@ -9,6 +9,9 @@
   background-color: black;
   color: v.$grisClaro;
   padding: 1rem;
+  border-bottom: 2px solid v.$morado;
+  position: sticky;
+  top: 0;
 
   h2 {
     font-size: 5rem;

@@ -1,0 +1,31 @@
+@use "base/variables" as v;
+@use "base/mixins" as m;
+
+
+.projects-heading{
+    font-size: 5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: v.$grisClaro;
+}
+
+.main{
+     width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contenedor__projects{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+
+    @include m.tablet {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+}

@@ -1,0 +1,44 @@
+@use "base/variables" as v;
+@use "base/mixins" as m;
+
+
+.project{
+    background-color: #c800ff70;
+    color: v.$grisClaro;
+    padding: 1rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 350px;
+    
+    transition:  transform  300ms;
+
+   
+    &:hover {
+        transform: translateY(-5px);
+        background-color:   #7b009a;
+    }
+
+    h3 {
+        font-size: 3rem;
+        margin-bottom: 0.5rem;
+    }
+
+    p {
+        font-size: 2rem;
+      margin: 0;
+        color: v.$grisClaro;
+    }
+
+    a {
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        background-color: v.$grisClaro;
+
+        border-radius: 4px;
+        transition: background-color 300ms;
+
+        &:hover {
+            
+        }
+    }
+}
