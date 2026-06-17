@@ -2,13 +2,13 @@
   "name": "Portfolio",
   "version": "1.0.0",
   "description": "Delivery App, BEM, SASS, Gulp, CSS Grid",
-  "homepage": "https://github.com/yorudevv-hub/Reaal-state-#readme",
+  "homepage": "https://github.com/yorudevv-hub/Portfolio-dev-web#readme",
   "bugs": {
-    "url": "https://github.com/yorudevv-hub/Reaal-state-/issues"
+    "url": "https://github.com/yorudevv-hub/Portfolio-dev-web/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yorudevv-hub/Reaal-state-.git"
+    "url": "git+https://github.com/yorudevv-hub/Portfolio-dev-web.git"
   },
   "license": "ISC",
   "author": "Juan De la torre @codigoconjuan",

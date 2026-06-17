@@ -1,16 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Real State</title>
+    <title>Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="build/css/app.css">
 </head>
-<body>
 
+<body>
+    <header class="header">
+
+        <h2>Yoru <span>Dev</span></h2>
+        <nav class="nav">
+
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#projects">Projects</a>
+            <a class="nav-link" href="#contact">Contact</a>
+
+        </nav>
+    </header>
+
+    <main class="main">
+        <h1 id="projects">Projects</h1>
+
+        <div class="contenedor__projects">
+            <div class="project">
+                <img src="images/project1.png" alt="Project 1">
+                <h3>Project 1</h3>
+                <p>Description of Project 1.</p>
+            </div>
+            <div class="project">
+                <img src="images/project2.png" alt="Project 2">
+                <h3>Project 2</h3>
+                <p>Description of Project 2.</p>
+            </div>
+            <div class="project">
+                <img src="images/project3.png" alt="Project 3">
+                <h3>Project 3</h3>
+                <p>Description of Project 3.</p>
+            </div>
+        </div>
+    </main>
+
+    <section class="about-section">
+        <div class="about-container">
+            <div>
+                <h2>About</h2>
+                <p>Hola, soy Cristian (Cris).
+                    Desarrollador web en formación enfocado en Frontend y Backend.
+                    Tecnologías: HTML, CSS, JavaScript, TypeScript, React, Sass, Laravel, Node.js y PHP.
+                    Construyendo proyectos, aprendiendo cada día y mejorando línea por línea.</p>
+            </div>
+            <div class="image-container">
+                <img src="build/img/logo.jpeg" alt="Yoru Dev Logo">
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <h2>Contact</h2>
+            <h3>Si quieres contactarme, puedes hacerlo a través de los siguientes medios:</h3>
+
+            <nav class="contact-links">
+                <ul>
+                    <li><a href="mailto:cris@example.com">Email</a></li>
+                    <li><a href="https://twitter.com/yorudevv" target="_blank">Twitter</a></li>
+                    <li><a href="https://linkedin.com/in/yorudevv" target="_blank">LinkedIn</a></li>
+                </ul>
+            </nav>
+
+            <form class="contact-form" action="">
+                <fieldset>
+                    <legend>Contact Form</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="submit">Send</button>
+                </fieldset>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <p>&copy; 2026 Yoru Dev. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
+
 </html>
