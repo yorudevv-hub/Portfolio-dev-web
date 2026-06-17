@@ -3,6 +3,7 @@
 html {
     font-size: 62.5%;
     box-sizing: border-box;
+   
 }
 *, *:before, *:after {
     box-sizing: inherit;
@@ -11,7 +12,8 @@ html {
 body {
     font-family: v.$fuentePrincipal;
     font-size: 1.6rem;
-    background-color: darken(v.$grisClaro, 3%);
+    color: white;
+     background-color: black;
 }
 .contenedor {
     width: 95%;

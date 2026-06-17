@@ -1,3 +1,14 @@
 @use "base/variables" as v;
 @use "base/mixins" as m;
 
+.nav{
+ transition: transform 300ms ;
+ display: flex;
+ align-items: center;
+ gap: 1rem;
+
+ a:hover{
+    color: v.$morado;
+}
+}
+
