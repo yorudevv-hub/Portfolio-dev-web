@@ -10,8 +10,7 @@
   color: v.$grisClaro;
   padding: 1rem;
   border-bottom: 2px solid v.$morado;
-  position: sticky;
-  top: 0;
+
 
   h2 {
     font-size: 5rem;
@@ -29,7 +28,8 @@
   @include m.tablet {
     flex-direction: row;
     justify-content: space-between;
-
+      position: sticky;
+  top: 0;
     a {
       font-size: 2.5rem;
       margin-left: 2.5rem;

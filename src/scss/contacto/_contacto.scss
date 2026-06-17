@@ -1,0 +1,110 @@
+@use "base/variables" as v;
+@use "base/mixins" as m;
+
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  text-align: center;
+  gap: 2rem;
+  @include m.tablet {
+    flex-direction: row;
+  }
+
+  p {
+    max-width: 300px;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-right: 2rem;
+    font-size: 3rem;
+  }
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+
+  button{
+    padding: 0.75rem;
+    font-size: 1.6rem;
+    border: none;
+    border-radius: 4px;
+    background-color: v.$morado;
+    color: v.$grisClaro;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: darken(v.$morado, 10%);
+    }
+  }
+
+  legend {
+    font-size: 3.5rem;
+    color: v.$grisClaro;
+  }
+
+  fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: none;
+
+    label {
+      font-size: 2.5rem;
+      color: v.$grisClaro;
+    }
+
+    input,
+    textarea {
+      padding: 0.5rem;
+      font-size: 1.6rem;
+      border: 2px solid v.$grisClaro;
+      border-radius: 4px;
+      background-color: transparent;
+      color: v.$grisClaro;
+
+      &:focus {
+        outline: none;
+        border-color: v.$morado;
+      }
+    }
+
+    textarea {
+      resize: vertical;
+    }
+  }
+}
+
+.contact-links {
+  ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+        justify-content: center;
+    align-items: center;
+  }
+  a{
+    font-size: 2.5rem;
+    color: v.$grisClaro;
+    text-decoration: none;
+   
+    transition: border-color 0.3s;
+
+    &:hover {
+      color: v.$morado;
+    }
+  }
+}
+
+
+.footer{
+    text-align: center;
+}
