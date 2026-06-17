@@ -1,13 +1,22 @@
 {
-  "name": "cafeteria",
+  "name": "Portfolio",
   "version": "1.0.0",
   "description": "Delivery App, BEM, SASS, Gulp, CSS Grid",
+  "homepage": "https://github.com/yorudevv-hub/Reaal-state-#readme",
+  "bugs": {
+    "url": "https://github.com/yorudevv-hub/Reaal-state-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yorudevv-hub/Reaal-state-.git"
+  },
+  "license": "ISC",
+  "author": "Juan De la torre @codigoconjuan",
+  "type": " ",
   "main": "index.js",
   "scripts": {
     "dev": "gulp"
   },
-  "author": "Juan De la torre @codigoconjuan",
-  "license": "ISC",
   "devDependencies": {
     "autoprefixer": "^10.3.1",
     "cssnano": "^5.0.7",
